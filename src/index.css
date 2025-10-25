@@ -1,0 +1,136 @@
+:root {
+  --primary: #4a6bff;
+  --bg: #f4f6fb;
+  --text: #2c3e50;
+  --note-bg: #fff;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.navbar {
+  background: var(--primary);
+  color: white;
+  padding: 1rem 2rem;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.footer {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: #555;
+  background: #eaeaea;
+}
+
+main {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.add-note input,
+.add-note textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 0.7rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.add-note button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+.add-note button:hover {
+  opacity: 0.85;
+}
+
+.search-filter {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+.search-filter input,
+.search-filter select {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+}
+
+.notes-list {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2rem;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}
+
+.note {
+  background: var(--note-bg);
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.note h3 {
+  margin: 0 0 0.5rem;
+}
+.note .tag {
+  background: #e0e7ff;
+  color: #4a6bff;
+  padding: 3px 8px;
+  border-radius: 5px;
+  font-size: 0.8rem;
+}
+.note small {
+  display: block;
+  margin-top: 5px;
+  color: #666;
+}
+.note .actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+.note button {
+  border: none;
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+.note button:hover {
+  opacity: 0.8;
+}
+.note button.delete {
+  background: #ff6b6b;
+  color: white;
+}
+.note button:not(.delete) {
+  background: #e3e8ff;
+  color: #333;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .navbar {
+    text-align: center;
+  }
+  main {
+    margin: 1rem;
+  }
+}
